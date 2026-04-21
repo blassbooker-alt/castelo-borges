@@ -1,0 +1,1 @@
+{\n  "name": "whatsapp-voice-message-automation-app",\n  "version": "1.0.0",\n  "description": "A WhatsApp voice message automation app",\n  "main": "src/index.js",\n  "scripts": {\n    "start": "node src/index.js"\n  },\n  "dependencies": {\n    "whatsapp-web.js": "^1.17.0",\n    "express": "^4.18.2",\n    "dotenv": "^10.0.0",\n    "text-to-speech-js": "^0.1.2"\n  }\n}
